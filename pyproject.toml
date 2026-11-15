@@ -7,7 +7,15 @@ authors = [
     { name = "Margarida Belo", email = "maria.liragomes@edu.em-lyon.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "ipykernel>=7.4.0",
+    "matplotlib>=3.11.2",
+    "openpyxl>=3.1.5",
+    "pandas>=3.1.1",
+    "ruff>=0.17.5",
+    "scikit-learn>=1.9.1",
+    "streamlit>=1.67.0",
+]
 
 [project.scripts]
 margarida-course06 = "margarida_course06:main"
