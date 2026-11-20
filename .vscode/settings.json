@@ -63,6 +63,13 @@
     // --- Line endings ---
     "files.eol": "\n",
 
+    // --- Copilot inline suggestions ---
+    "editor.inlineSuggest.enabled": false,
+    "github.copilot.enable": {
+        "*": false
+    },
+    "github.copilot.nextEditSuggestions.enabled": false,
+
     // --- Copilot: commit messages ---
     "github.copilot.chat.commitMessageGeneration.instructions": [
         {
@@ -70,3 +77,4 @@
         }
     ]
 }
+
